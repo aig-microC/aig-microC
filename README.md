@@ -6,6 +6,8 @@ Como podrás ver mis proyectos tienen mucho que ver con la radio por internet y 
 
 Los proyectos que voy subiendo a github son, por orden de más reciente a más antiguo:
 
+10 - [copia_rapida - Programa para sincronizar directorios con la versión más reciente de cada lado, borrando ficheros eliminados y pensado para sincronizar GB](https://github.com/aig-microC/copia_rapida)
+
 9 - [Caldera-email - Control remoto de una caldera mediante correos electrónicos](https://github.com/aig-microC/Caldera-email)
 
 8 - [radio-gui-rust - Versión para un *PC* que utiliza solo rust para la reproducción de las emisoras (una versión anterior utilizaba VLC)](https://github.com/aig-microC/radio-gui-rust)
