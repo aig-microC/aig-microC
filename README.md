@@ -6,6 +6,8 @@ Como podrás ver mis proyectos tienen mucho que ver con la radio por internet y 
 
 Los proyectos que voy subiendo a github son, por orden de más reciente a más antiguo:
 
+11 - [radio-rust-gui-X-W - Versión actualizada de 8 -radio-gui-rust, que corre en X11 y Wayland o en windows. Se ha añadido un menú para configuración](https://github.com/aig-microC/radio-rust-gui-X-W)
+
 10 - [copia_rapida - Programa para sincronizar directorios con la versión más reciente de cada lado, borrando ficheros eliminados y pensado para sincronizar GB](https://github.com/aig-microC/copia_rapida)
 
 9 - [Caldera-email - Control remoto de una caldera mediante correos electrónicos](https://github.com/aig-microC/Caldera-email)
